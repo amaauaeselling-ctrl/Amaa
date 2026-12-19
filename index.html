@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free preliminary engineering calculations for HVAC, electrical, plumbing and estimating.">
+<title>MEP SmartCalc | AMAA</title>
+<link rel="stylesheet" href="styles.css">
+<script src="calculations.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">M</span><span>MEP<span class="accent">SmartCalc</span><small>by AMAA</small></span></div><span class="version">v0.1.0 · Open source</span></header>
+<main>
+<section class="intro"><p class="eyebrow">MEP ENGINEERING TOOLKIT</p><h1>From site question<br>to calculated answer.</h1><p>Quick preliminary calculations, transparent formulas and clear units — directly in your browser.</p></section>
+<div class="workspace">
+<aside aria-label="Calculators"><h2>Calculators</h2><nav id="tools"></nav></aside>
+<section class="panel" aria-labelledby="tool-title"><div class="panel-heading"><div><span id="category" class="tag"></span><h2 id="tool-title"></h2><p id="description"></p></div><button id="reset" class="secondary" type="button">Reset</button></div>
+<form id="calculator" novalidate><div id="fields" class="fields"></div><button class="primary" type="submit">Calculate <span aria-hidden="true">→</span></button></form>
+<p class="error" id="error" role="alert"></p>
+<section id="results" class="results" aria-live="polite" hidden><div class="result-head"><h3>Calculation results</h3><button id="copy" type="button" class="secondary">Copy results</button></div><div id="values" class="values"></div><p id="copy-status" role="status"></p></section>
+<div class="method"><h3>Calculation method</h3><p id="formula" class="formula"></p><p id="limits"></p></div>
+</section>
+</div>
+<footer><p>Preliminary estimates only. Verify input data, project requirements, manufacturer data and applicable standards with a qualified engineer before design, procurement or installation.</p><p>MIT license · No account or server required</p></footer>
+</main>
+</body>
+</html>
